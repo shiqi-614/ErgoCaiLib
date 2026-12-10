@@ -1,0 +1,100 @@
+(footprint "Battery_18650_Wired"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "An 18650 cell with leads (a protected cell with a PH 2.0 plug), lying in a cut-out of the board on the case's bottom plate: no pads, the cell's outline at most 18.8 mm across and 69.5 mm long on F.CrtYd, its model's axis 4.4 mm over the board's top (a 5 mm gap under a 1.6 mm board: the cell's bottom 5 mm under the board's top)")
+	(tags "battery 18650 wired cell")
+	(property "Reference" "REF**"
+		(at 0 -36 0)
+		(layer "F.Fab")
+		(uuid "6a1f2c3e-1b7d-4c55-9f0a-2d2e8f5b7a01")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Battery_18650_Wired"
+		(at 0 36 0)
+		(layer "F.Fab")
+		(uuid "6a1f2c3e-1b7d-4c55-9f0a-2d2e8f5b7a02")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6a1f2c3e-1b7d-4c55-9f0a-2d2e8f5b7a03")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6a1f2c3e-1b7d-4c55-9f0a-2d2e8f5b7a04")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(fp_rect
+		(start -9.4 -34.75)
+		(end 9.4 34.75)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "6a1f2c3e-1b7d-4c55-9f0a-2d2e8f5b7a05")
+	)
+	(fp_rect
+		(start -9.4 -34.75)
+		(end 9.4 34.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6a1f2c3e-1b7d-4c55-9f0a-2d2e8f5b7a06")
+	)
+	(fp_text user "+ leads"
+		(at 0 -32 0)
+		(layer "F.Fab")
+		(uuid "6a1f2c3e-1b7d-4c55-9f0a-2d2e8f5b7a07")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(embedded_fonts no)
+	(model "${ERGOCAI_LIB}/3dmodels/Battery_18650.stp"
+		(offset
+			(xyz 0 -34.75 4.4)
+		)
+		(scale
+			(xyz 1.0444 1.0444 1.0725)
+		)
+		(rotate
+			(xyz 90 90 0)
+		)
+	)
+)
