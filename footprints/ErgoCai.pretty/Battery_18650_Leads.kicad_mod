@@ -1,0 +1,209 @@
+(footprint "Battery_18650_Leads"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "An 18650 cell with soldered leads to a JST PH plug, in the case's battery opening where Battery_Holder_18650_Nickel is: that holder's outline and courtyard, the cell's model, no holder and no pads (the board's back under it free, e.g. for an M.2 card)")
+	(property "Reference" "REF**"
+		(at -1.016 0 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "df60221f-c392-439f-b440-ded7a396f9a0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Battery_18650_Leads"
+		(at 1.016 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "fc020fde-ed91-427a-b82f-c778dace1cbe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "11b9bf5e-e9d1-48f4-b9a5-a4ce7289f6e8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5bf60cfc-eb65-4f99-9761-e777a9406de3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(fp_rect
+		(start -9 -35.3)
+		(end 9 35.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "535f41c9-e724-4a93-a590-8108e49f7ff1")
+	)
+	(fp_line
+		(start -9 -32.5)
+		(end -9 32.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5899ea44-2ba2-409f-bafc-bb3bad4ad43b")
+	)
+	(fp_line
+		(start -9 -32.5)
+		(end 9 -32.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "06c67b4e-6b03-4192-8ea2-7c9f79947dc7")
+	)
+	(fp_line
+		(start -9 32.5)
+		(end 9 32.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5802df5d-77ca-4434-bde9-bf784c17f24f")
+	)
+	(fp_line
+		(start -5.565 -35.225)
+		(end 5.565 -35.225)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "123c6de2-88c6-4070-977a-92ff31f018a9")
+	)
+	(fp_line
+		(start -5.565 -22.225)
+		(end -5.565 -35.225)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4c84c3be-3086-4959-80dc-31b5aea1bbfc")
+	)
+	(fp_line
+		(start -5.565 22.225)
+		(end -5.565 35.225)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5d843693-e941-460d-be2d-91a5d8ea6cc0")
+	)
+	(fp_line
+		(start -5.565 22.225)
+		(end 5.565 22.225)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4bc99aab-74d3-4ea8-8767-2d1f6b547977")
+	)
+	(fp_line
+		(start 2.54 -24)
+		(end 2.54 -22.22)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fa789585-1d0d-46f2-947d-0f7137e05d93")
+	)
+	(fp_line
+		(start 5.565 -22.225)
+		(end -5.565 -22.225)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ffb8b9ed-0f7d-4e2a-bdc9-c814d60a434b")
+	)
+	(fp_line
+		(start 5.565 -22.225)
+		(end 5.565 -35.225)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c4006b0f-9a98-49c8-b0d7-2e34c04a241a")
+	)
+	(fp_line
+		(start 5.565 22.225)
+		(end 5.565 35.225)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "730da252-7cd5-4eac-9e57-b68bb14f31e7")
+	)
+	(fp_line
+		(start 5.565 35.225)
+		(end -5.565 35.225)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "34cc377a-a8d4-4443-a6f6-1e3838ac33db")
+	)
+	(fp_line
+		(start 9 32.5)
+		(end 9 -32.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "da23645a-be93-49a4-b4f3-3234e38ad61c")
+	)
+	(embedded_fonts no)
+	(model "${ERGOCAI_LIB}/3dmodels/Battery_18650.stp"
+		(offset
+			(xyz 0 -32.5 10)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 90 90 0)
+		)
+	)
+)
