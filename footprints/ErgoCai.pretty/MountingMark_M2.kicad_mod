@@ -1,0 +1,88 @@
+(footprint "MountingMark_M2"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Where an M2 standoff of a module mounted over the board stands on the case, not on the board: no pad and no hole, so the board under it keeps its copper. Dwgs.User: the case's M2 clearance hole (2.2 mm), the round cut a case takes from it; F.Fab: the screw's head (3.8 mm) and the standoff (M2 hexagon, 3.2 mm across its flats)")
+	(tags "mounting standoff M2 case mark")
+	(property "Reference" "REF**"
+		(at 0 -3 0)
+		(layer "F.Fab")
+		(uuid "e9481fd2-342f-5adf-b262-a8e17eeb41c7")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "MountingMark_M2"
+		(at 0 3 0)
+		(layer "F.Fab")
+		(uuid "85606a4f-0db3-580b-a74a-e08cc1e05591")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9cd9d976-22ec-5189-a4ed-91c9be7e70fb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "397672cb-b93c-51dd-8810-7d1444189575")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(fp_circle
+		(center 0 0)
+		(end 1.1 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "8d99a3bd-b80d-5922-b1f6-00b67fdcd80b")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 1.9 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b8fd3715-a444-5a1a-b114-05d4db445f73")
+	)
+	(fp_poly
+		(pts (xy 0.0 1.8475) (xy -1.6 0.9238) (xy -1.6 -0.9238) (xy -0.0 -1.8475) (xy 1.6 -0.9238) (xy 1.6 0.9238))
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "cf1acd2d-2339-5061-9a48-f9f6a78aab0b")
+	)
+	(embedded_fonts no)
+)
