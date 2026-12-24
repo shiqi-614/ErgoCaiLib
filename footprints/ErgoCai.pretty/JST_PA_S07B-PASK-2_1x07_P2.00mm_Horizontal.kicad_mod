@@ -245,9 +245,9 @@
 		(remove_unused_layers no)
 	)
 	(embedded_fonts no)
-	(model "${ERGOCAI_LIB}/3dmodels/JST_PA_S07B-PASK-2_1x07_P2.00mm_Horizontal.wrl"
+	(model "${ERGOCAI_LIB}/3dmodels/CONN-TH_S07B-PASK-2-LF-SN.wrl"
 		(offset
-			(xyz 0 0 0)
+			(xyz 6 -2.575 0)
 		)
 		(scale
 			(xyz 1 1 1)

@@ -266,15 +266,15 @@
 		(remove_unused_layers no)
 	)
 	(embedded_fonts no)
-	(model "${ERGOCAI_LIB}/3dmodels/JST_PA_S10B-PASK-2_1x10_P2.00mm_Horizontal.wrl"
+	(model "${ERGOCAI_LIB}/3dmodels/CONN-TH_S10B-PASK-2.wrl"
 		(offset
-			(xyz 0 0 0)
+			(xyz 9 -2.35 0)
 		)
 		(scale
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 0)
+			(xyz 0 0 180)
 		)
 	)
 )
