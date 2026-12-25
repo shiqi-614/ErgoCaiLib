@@ -75,6 +75,7 @@
 	(fp_rect (start 4.05 16.725) (end 4.85 18.325) (stroke (width 0.05) (type solid)) (fill no) (layer "F.Fab") (uuid "c6b6495a-c2b7-5b99-bf6f-12199f9d5b0a"))
 	(fp_rect (start 5.45 18.325) (end 6.25 19.925) (stroke (width 0.05) (type solid)) (fill no) (layer "F.Fab") (uuid "ce396935-9d6b-5989-a2ea-591216b3759f"))
 	(fp_rect (start 4.05 19.425) (end 4.85 21.025) (stroke (width 0.05) (type solid)) (fill no) (layer "F.Fab") (uuid "51ecad22-89be-5eb8-a7ab-4a98c811342b"))
+	(fp_rect (start 6.05 0) (end 7.05 0.6) (stroke (width 0.05) (type solid)) (fill no) (layer "F.Fab") (uuid "eea0b897-18b0-52ab-8826-21aa83b275f6"))
 	(fp_rect (start -1.15 -15.875) (end 2.25 15.875) (stroke (width 0.05) (type solid)) (fill no) (layer "F.Fab") (uuid "4455dce0-49ff-520a-bac4-52c9ed2160f6"))
 	(fp_text user "nRF52840" (at 7.45 -9.1 0) (layer "F.Fab") (uuid "a60df2b6-8335-5eff-aa6c-b0a76756ec56") (effects (font (size 0.8 0.8) (thickness 0.12))))
 	(fp_text user "charger" (at 8.75 15.5 0) (layer "F.Fab") (uuid "20e60ac7-6640-5e5c-bd39-f8c164322751") (effects (font (size 0.45 0.45) (thickness 0.0675))))
