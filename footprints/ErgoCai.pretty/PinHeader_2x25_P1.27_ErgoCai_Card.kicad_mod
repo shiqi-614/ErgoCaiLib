@@ -4,7 +4,7 @@
 	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "The holes for ErgoCai's nRF52840 card's 2x25 1.27 mm male header (XKB X1321WV-2x25J-C30D23, C2881807: plastic 3.40 x 31.75 x 1.0, square pins 0.4), soldered on the board's front, the card on top of it (ErgoCai_nRF52840_Card_2x25 at this origin): pin n of the card is pin n here. Holes 0.70 (the header's drawing), pads 1.07; the plastic on the board's front (z 0-1), the card's 2.3 mm tails through the card, the 3.0 mm pins through the board, 1.4 out of its back, soldered there")
-	(property "Reference" "REF**" (at 0 0 0) (layer "F.SilkS") (hide yes) (uuid "d2c5ac74-58a2-53bf-9272-74e66e288141") (effects (font (size 1 1) (thickness 0.15))))
+	(property "Reference" "REF**" (at 0 0 0) (layer "F.SilkS") (hide yes) (uuid "d2c5ac74-58a2-53bf-9272-74e66e288141") (effects (font (size 1 1) (thickness 0.17))))
 	(property "Value" "PinHeader_2x25_P1.27_ErgoCai_Card" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "ccc93b9a-a355-5be7-acca-1e117f5c8ace") (effects (font (size 1 1) (thickness 0.15))))
 	(property "Datasheet" "" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "26eb4a9e-2924-5189-9087-e668bcca25e2") (effects (font (size 1 1) (thickness 0.15))))
 	(property "Description" "" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "525b3ebf-0796-537c-af72-52985088bdc9") (effects (font (size 1 1) (thickness 0.15))))

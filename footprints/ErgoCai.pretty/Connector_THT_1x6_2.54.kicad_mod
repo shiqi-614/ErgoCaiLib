@@ -4,7 +4,7 @@
 	(generator_version "9.0")
 	(layer "F.Cu")
 	(descr "6 plated holes, 1 x 6 at 2.54 mm, pads only (wires, a header or test clips by hand), as Connector_THT_1x4_2.54 (1.7 mm pads, 1.0 mm drill); pin 1 at y -6.35")
-	(property "Reference" "REF**" (at 0 0 0) (layer "F.SilkS") (hide yes) (uuid "9e5cccc6-2457-497d-b0c9-e262da5a6ba2") (effects (font (size 1 1) (thickness 0.15))))
+	(property "Reference" "REF**" (at 0 0 0) (layer "F.SilkS") (hide yes) (uuid "9e5cccc6-2457-497d-b0c9-e262da5a6ba2") (effects (font (size 1 1) (thickness 0.17))))
 	(property "Value" "Connector_THT_1x6_2.54" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "344461f9-62ec-4352-80b4-9aecab4fccab") (effects (font (size 1 1) (thickness 0.15))))
 	(property "Datasheet" "" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "86068774-fb1c-4f2e-babe-8eecdbef758f") (effects (font (size 1 1) (thickness 0.15))))
 	(property "Description" "" (at 0 0 0) (layer "F.Fab") (hide yes) (uuid "7caa94a4-fded-45d5-a6f2-9bc342163bff") (effects (font (size 1 1) (thickness 0.15))))

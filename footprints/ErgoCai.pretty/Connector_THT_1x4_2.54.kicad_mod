@@ -1,7 +1,7 @@
 (footprint "Connector_THT_1x4_2.54" (version 20210424) (generator pcbnew) (layer "F.Cu")
   (tedit 60C60B16)
   (fp_text reference "REF**" (at 0 -6.096) (layer "F.SilkS")
-    (effects (font (size 1 1) (thickness 0.15)))
+    (effects (font (size 1 1) (thickness 0.17)))
     (tstamp fecbf684-8147-45e1-a6bd-55f1c79aeb2d)
   )
   (fp_text value "Connector_THT_1x4_2.54" (at 0 6.223) (layer "F.Fab")
