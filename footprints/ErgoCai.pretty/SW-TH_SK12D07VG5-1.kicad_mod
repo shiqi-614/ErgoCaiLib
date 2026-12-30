@@ -52,7 +52,7 @@
 	(attr through_hole)
 	(fp_line
 		(start -4.4 -2.2)
-		(end -4.4 -1.72)
+		(end -4.4 -1.8)
 		(stroke
 			(width 0.25)
 			(type solid)
@@ -61,7 +61,7 @@
 		(uuid "d46325e6-ffdb-4502-a7e0-f3f08221618e")
 	)
 	(fp_line
-		(start -4.4 1.71)
+		(start -4.4 1.8)
 		(end -4.4 2.2)
 		(stroke
 			(width 0.25)
@@ -69,36 +69,6 @@
 		)
 		(layer "F.SilkS")
 		(uuid "bf3cd6f8-3bc7-46c3-8383-efd11f4e9fe1")
-	)
-	(fp_line
-		(start -2.03 7.2)
-		(end -2.03 2.2)
-		(stroke
-			(width 0.25)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "256eed69-1fcf-46df-827a-0e8db4c96ddd")
-	)
-	(fp_line
-		(start -2.03 7.2)
-		(end 0 7.2)
-		(stroke
-			(width 0.25)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "466c7754-280a-4dad-8f3c-192ac3f5dbff")
-	)
-	(fp_line
-		(start 0 2.2)
-		(end 0 7.2)
-		(stroke
-			(width 0.25)
-			(type solid)
-		)
-		(layer "F.SilkS")
-		(uuid "ef54a9ce-ccee-46ef-8959-3b38531585b0")
 	)
 	(fp_line
 		(start 4.4 -2.2)
@@ -112,7 +82,7 @@
 	)
 	(fp_line
 		(start 4.4 -2.2)
-		(end 4.4 -1.72)
+		(end 4.4 -1.8)
 		(stroke
 			(width 0.25)
 			(type solid)
@@ -121,7 +91,7 @@
 		(uuid "f658b598-06ee-42a4-8239-711bf8eb9cdd")
 	)
 	(fp_line
-		(start 4.4 1.71)
+		(start 4.4 1.8)
 		(end 4.4 2.2)
 		(stroke
 			(width 0.25)
@@ -200,7 +170,7 @@
 	(pad "4" thru_hole oval
 		(at 4.15 0 270)
 		(size 3 2)
-		(drill oval 1.799996 0.999998)
+		(drill oval 2 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "38220d85-8e34-43cf-a0bc-a1db23f1e2e0")
@@ -208,7 +178,7 @@
 	(pad "5" thru_hole oval
 		(at -4.15 0 270)
 		(size 3 2)
-		(drill oval 1.799996 0.999998)
+		(drill oval 2 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(uuid "16d83423-f219-405a-91e8-c177a59e6268")
