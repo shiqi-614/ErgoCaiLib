@@ -49,7 +49,7 @@
 			)
 		)
 	)
-	(attr smd exclude_from_pos_files exclude_from_bom)
+	(attr smd exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
 	(fp_rect
 		(start -1.2 -7.55)
 		(end 1.2 7.55)
@@ -81,17 +81,6 @@
 		(fill yes)
 		(layer "F.SilkS")
 		(uuid "7980531a-3903-559f-bbeb-e7aa0129c8ea")
-	)
-	(fp_rect
-		(start -1.5 -7.85)
-		(end 1.5 7.85)
-		(stroke
-			(width 0.05)
-			(type default)
-		)
-		(fill no)
-		(layer "F.CrtYd")
-		(uuid "90e499e0-a6c0-575e-8912-8a2db0644d21")
 	)
 	(pad "1" smd circle
 		(at 0 -6.35)

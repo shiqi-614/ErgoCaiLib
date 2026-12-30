@@ -52,6 +52,42 @@
 			)
 		)
 	)
+	(property "FT Position Offset" "-0.635,-3.81"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2b337434-01c8-5bca-849d-18312437a132")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "FT Layer Override" "bottom"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ad6d06fb-daaa-5ba9-889d-4178d2705246")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part" "C41430893"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a428724c-7af4-5180-a934-708f99c64112")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
 	(attr smd)
 	(fp_line
 		(start -6.085176 -3.95022)
@@ -75,7 +111,7 @@
 	)
 	(fp_line
 		(start -4.085176 -6.75022)
-		(end 1.814824 -6.75022)
+		(end 1.6 -6.75022)
 		(stroke
 			(width 0.15)
 			(type solid)
@@ -84,7 +120,7 @@
 		(uuid "a47166b0-24e0-4794-8f26-4c0df7c8d0bf")
 	)
 	(fp_line
-		(start 3.314824 -6.75022)
+		(start 3.48 -6.75022)
 		(end 4.864824 -6.75022)
 		(stroke
 			(width 0.15)
