@@ -6,11 +6,12 @@
 	(property "Reference" "REF**"
 		(at 0 -8.6 0)
 		(layer "F.SilkS")
+		(hide yes)
 		(uuid "5e4a3f48-958d-5beb-8a1a-07133ce8902f")
 		(effects
 			(font
-				(size 0.8 0.8)
-				(thickness 0.12)
+				(size 1 1)
+				(thickness 0.15)
 			)
 		)
 	)
@@ -65,7 +66,7 @@
 		(start -1.25 -7.6)
 		(end 1.25 7.6)
 		(stroke
-			(width 0.12)
+			(width 0.15)
 			(type default)
 		)
 		(fill no)
@@ -75,7 +76,7 @@
 	(fp_poly
 		(pts (xy -2.4 -5.7) (xy -2.4 -7.0) (xy -1.75 -6.35))
 		(stroke
-			(width 0.1)
+			(width 0.15)
 			(type solid)
 		)
 		(fill yes)
